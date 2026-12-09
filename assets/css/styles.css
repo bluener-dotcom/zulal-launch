@@ -355,6 +355,7 @@ table{border-collapse:collapse;width:100%}
 .err{
   display:flex;gap:6px;font-size:.8rem;font-weight:400;color:#A33A2A;margin-top:6px;
 }
+.err[hidden]{display:none}
 .err::before{content:"!";font-weight:600}
 .field.is-invalid input,.field.is-invalid select{border-color:#C2553F;background:#FDF6F4}
 .field.is-invalid input:focus,.field.is-invalid select:focus{box-shadow:0 0 0 3px rgba(194,85,63,.14)}
