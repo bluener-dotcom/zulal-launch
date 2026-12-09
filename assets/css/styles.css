@@ -322,6 +322,7 @@ table{border-collapse:collapse;width:100%}
   border-radius:var(--r-lg);padding:clamp(20px,4.5vw,34px);
   box-shadow:var(--shadow-2);
 }
+.book__panel h3{color:var(--ink)}
 .form__head{margin-bottom:22px}
 .form__head h3{font-size:1.18rem;font-weight:600}
 .form__head p{font-size:.88rem;color:var(--muted);margin-top:4px}
