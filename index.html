@@ -19,8 +19,50 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=Readex+Pro:wght@300;400;500&display=swap">
 <link rel="stylesheet" href="assets/css/styles.css?v=7">
 <script>try{if(sessionStorage.getItem("zulal-demo-note")==="off")document.documentElement.classList.add("dnote-off")}catch(e){}</script>
+<style>
+/* ---- Bluener Technologies: first-open demo disclosure (inline on purpose: it must paint before anything else, whatever the page's own CSS does) ---- */
+.bgate-src{position:fixed;inset-block-start:0;inset-inline-start:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.bgate{position:fixed;inset:0;z-index:2147483600;display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto;background:rgba(8,22,41,.965);color:#fff;direction:rtl;text-align:right;font-family:"Tajawal","IBM Plex Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif}
+html.bgate-off .bgate{display:none}
+.bgate-src:checked ~ .bgate{display:none}
+.bgate__panel{position:relative;width:100%;max-width:620px;margin:auto;background:#0d2340;border:1px solid rgba(34,211,238,.38);border-radius:18px;padding:clamp(20px,4vw,32px);box-shadow:0 34px 90px -34px rgba(0,0,0,.9)}
+.bgate__kicker{display:inline-block;margin:0 0 14px;padding:5px 13px;border-radius:999px;background:rgba(37,99,235,.24);border:1px solid rgba(37,99,235,.55);color:#c7dcff;font-size:.78rem;font-weight:700;letter-spacing:.02em;line-height:1.6}
+.bgate__h{margin:0;font-size:clamp(1.12rem,3.6vw,1.45rem);line-height:1.5;color:#fff;font-weight:700}
+.bgate__list{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:11px}
+.bgate__list li{position:relative;padding-inline-start:24px;font-size:clamp(.9rem,2.4vw,1rem);line-height:1.8;color:rgba(255,255,255,.87)}
+.bgate__list li::before{content:"";position:absolute;inset-inline-start:4px;inset-block-start:.72em;width:8px;height:8px;border-radius:50%;background:#22d3ee}
+.bgate__list b{color:#fff;font-weight:700}
+.bgate__btn{display:flex;align-items:center;justify-content:center;width:100%;margin-top:22px;padding:14px 20px;border:0;border-radius:12px;background:#2563eb;color:#fff;font-family:inherit;font-size:1rem;font-weight:700;line-height:1.4;cursor:pointer;transition:background .2s}
+.bgate__btn:hover{background:#1d4ed8}
+.bgate__btn:focus-visible{outline:3px solid #22d3ee;outline-offset:3px}
+.bgate__foot{margin:12px 0 0;font-size:.8rem;line-height:1.7;color:rgba(255,255,255,.62);text-align:center}
+@media (max-width:420px){.bgate{padding:12px}.bgate__panel{padding:18px 16px;border-radius:15px}}
+@media print{.bgate{position:static;background:#fff;color:#000;display:block}.bgate__panel{max-width:none;border:0;box-shadow:none;background:#fff;color:#000}}
+</style>
+<script>try{if(sessionStorage.getItem("bluener-demo-gate:zulal")==="ok")document.documentElement.classList.add("bgate-off")}catch(e){}</script>
 </head>
 <body id="top">
+<input type="checkbox" id="bgate-src" class="bgate-src" tabindex="-1" aria-hidden="true">
+<div class="bgate" id="bgate" role="dialog" aria-modal="true" aria-labelledby="bgate-h" aria-describedby="bgate-list" dir="rtl">
+  <div class="bgate__panel">
+    <p class="bgate__kicker">عرض تجريبي من Bluener Technologies</p>
+    <h2 class="bgate__h" id="bgate-h">قبل أن تبدأ: هذه صفحة عرض تجريبي، وليست متجرًا حقيقيًا</h2>
+    <ul class="bgate__list" id="bgate-list">
+      <li>هذه الصفحة مشروع تجريبي من تنفيذ <b>Bluener Technologies</b>، وليست موقعًا لشركة قائمة.</li>
+      <li>العلامة التجارية الظاهرة هنا <b>علامة افتراضية لا وجود لها</b>، والمنتجات والأسماء والشعارات كلها من نسج الخيال.</li>
+      <li><b>Bluener Technologies لا تبيع المنتجات المعروضة هنا</b>، ولا توزّعها، ولا تعرضها للبيع.</li>
+      <li>كل سعر ومواصفة وضمان ورقم في الصفحة <b>بيانات نموذجية</b>، وليست نتيجة حقيقية ولا عرضًا حقيقيًا.</li>
+      <li><b>لا يمكن شراء أو طلب أو شحن أي شيء</b> من هذه الصفحة، ولا يُرسَل أي طلب أو أي بيانات إلى أي جهة.</li>
+    </ul>
+    <label class="bgate__btn" for="bgate-src" role="button" tabindex="0" id="bgate-ok">فهمت، تابع العرض</label>
+    <p class="bgate__foot">شريط التنبيه أعلى الصفحة يبقى ظاهرًا أثناء التصفح.</p>
+  </div>
+</div>
+<script>(function(){var K="bluener-demo-gate:zulal",box=document.getElementById("bgate-src"),ok=document.getElementById("bgate-ok");if(!box)return;
+box.addEventListener("change",function(){try{if(box.checked)sessionStorage.setItem(K,"ok")}catch(e){}});
+if(ok)ok.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "||e.key==="Spacebar"){e.preventDefault();box.checked=true;try{sessionStorage.setItem(K,"ok")}catch(err){}}});
+try{if(!sessionStorage.getItem(K)&&ok){setTimeout(function(){try{ok.focus({preventScroll:true})}catch(e){}},80)}}catch(e){}})();</script>
+
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
 
 <div class="demo-bar" role="note">
