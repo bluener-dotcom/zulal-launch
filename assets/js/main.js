@@ -295,4 +295,16 @@
       form.scrollIntoView({ block: 'center', behavior: reduceMotion ? 'auto' : 'smooth' });
     });
   }
+  /* ------------------------------------------------------------------
+     8. شريط الملاحظة التجريبية: يبقى مخفيًا بقية الزيارة بعد إغلاقه
+     ------------------------------------------------------------------ */
+  var dnote = document.getElementById('dnote');
+  var dnoteX = document.getElementById('dnoteX');
+  if (dnote && dnoteX) {
+    dnoteX.addEventListener('click', function () {
+      dnote.hidden = true;
+      document.documentElement.classList.add('dnote-off');
+      try { sessionStorage.setItem('zulal-demo-note', 'off'); } catch (e) {}
+    });
+  }
 })();
