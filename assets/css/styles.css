@@ -552,3 +552,43 @@ table{border-collapse:collapse;width:100%}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 section[id],div[id="how"]{scroll-margin-top:84px}
+
+/* sample-data labels, attached to the figures themselves */
+.offer__num::after,
+.mbar__price::after {
+
+  content: "بيانات تجريبية";
+  display: inline-block;
+  margin-inline-start: 8px;
+  padding: 2px 8px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 10px;
+  line-height: 1.6;
+  font-weight: 600;
+  letter-spacing: .02em;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: .7;
+}
+
+/* a small label beside each figure that is not already covered by the offer chip */
+.smp {
+  display: inline-block;
+  margin-inline-start: 8px;
+  padding: 1px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 9.5px;
+  font-weight: 600;
+  vertical-align: middle;
+  white-space: nowrap;
+  opacity: .65;
+}
+
+/* the demo notice stays on screen at every scroll position */
+.demo-bar{
+  position:sticky;top:0;z-index:50;
+  box-shadow:0 6px 18px -14px rgba(12,14,12,.5);
+}
+.hdr{top:var(--demo-h,0px)}

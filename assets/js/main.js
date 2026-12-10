@@ -308,3 +308,19 @@
     });
   }
 })();
+
+/* ---------------------------------------------------------------
+   شريط التنبيه يبقى مثبتًا أثناء التمرير: نقيس ارتفاعه ليجلس
+   الترويسة تحته مباشرة بدل أن تختفي أو تتغطى.
+   --------------------------------------------------------------- */
+(function () {
+  function sync() {
+    var b = document.querySelector('.demo-bar, .demo-ribbon');
+    if (!b) return;
+    document.documentElement.style.setProperty('--demo-h', b.offsetHeight + 'px');
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', sync);
+  else sync();
+  window.addEventListener('load', sync);
+  window.addEventListener('resize', sync);
+})();
