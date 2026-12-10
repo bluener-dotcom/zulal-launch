@@ -479,6 +479,19 @@ table{border-collapse:collapse;width:100%}
 [data-reveal].is-in{opacity:1;transform:none}
 
 /* ---------- 24. Breakpoints ---------- */
+/* ---------- 19d. Small-screen adjustments for the check table and the note strip ---------- */
+@media (max-width:719px){
+  .tbl--ranges{font-size:.84rem}
+  .tbl--ranges th,.tbl--ranges td{padding:11px 7px;white-space:nowrap}
+  .tbl--ranges .u{display:block;margin-inline-start:0;font-size:.68rem;line-height:1.4}
+
+  .dnote__in{position:relative;padding-block:20px 18px}
+  .dnote__copy{padding-inline-end:46px}
+  .dnote__actions{width:100%;margin-inline-start:0;margin-top:6px}
+  .dnote__actions .btn{flex:1 1 auto;justify-content:center}
+  .dnote__x{position:absolute;inset-block-start:14px;inset-inline-end:14px;width:34px;height:34px}
+}
+
 @media (min-width:560px){
   .check__steps{grid-template-columns:1fr 1fr;gap:16px 28px}
   .radios{grid-template-columns:repeat(3,1fr)}
