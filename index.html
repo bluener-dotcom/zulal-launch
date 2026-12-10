@@ -17,7 +17,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="assets/img/hero.jpg">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;600;700&family=Readex+Pro:wght@300;400;500&display=swap">
-<link rel="stylesheet" href="assets/css/styles.css?v=1">
+<link rel="stylesheet" href="assets/css/styles.css?v=2">
+<script>try{if(sessionStorage.getItem("zulal-demo-note")==="off")document.documentElement.classList.add("dnote-off")}catch(e){}</script>
 </head>
 <body id="top">
 <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
@@ -185,23 +186,24 @@
   <section class="sec sec--ink" id="proof" aria-labelledby="proof-h">
     <div class="wrap">
       <div class="sec__head sec__head--tight">
-        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>الأرقام</p>
-        <h2 id="proof-h">ما يتغيّر في الماء، مقيسًا.</h2>
-        <p class="lead">قياسات على عيّنة ماء من شبكة القاهرة، قبل الوحدة وبعدها. الأرقام توضيحية لموقع تجريبي، وليست نتيجة فحص رسمي.</p>
+        <p class="eyebrow"><span class="dot" aria-hidden="true"></span>الفحص</p>
+        <h2 id="proof-h">ما تُزيله كل مرحلة، وما يقيسه الفحص أمامك.</h2>
+        <p class="lead">لا نطلب منك أن تثق بأرقام على صفحة. المراحل الخمس مكتوبة بما تحبسه كل واحدة، والفحص يجري على مياهك أنت، وتُكتب نتيجته أمامك على ورق يبقى معك.</p>
       </div>
 
       <div class="split split--even">
         <div class="table-wrap">
           <table class="tbl">
-            <caption class="sr-only">مقارنة قياسات الماء قبل وبعد وحدة زُلال هوم</caption>
+            <caption class="sr-only">المراحل الخمس وما تُزيله كل مرحلة</caption>
             <thead>
-              <tr><th scope="col">المؤشر</th><th scope="col">قبل</th><th scope="col">بعد</th></tr>
+              <tr><th scope="col">المرحلة</th><th scope="col">ما تُزيله</th></tr>
             </thead>
             <tbody>
-              <tr><th scope="row">الكلور المتبقي <span class="u">mg/L</span></th><td>0.8</td><td class="good">0.0</td></tr>
-              <tr><th scope="row">العكارة <span class="u">NTU</span></th><td>4.2</td><td class="good">0.3</td></tr>
-              <tr><th scope="row">الأملاح الذائبة <span class="u">mg/L</span></th><td>420</td><td class="good">65</td></tr>
-              <tr><th scope="row">الحديد <span class="u">mg/L</span></th><td>0.30</td><td class="good">0.02</td></tr>
+              <tr><th scope="row">01 · ترشيح ميكانيكي <span class="u">5 ميكرون</span></th><td>التراب والصدأ والرمل</td></tr>
+              <tr><th scope="row">02 · كربون نشط من قشر جوز الهند</th><td>الكلور والرائحة والطعم</td></tr>
+              <tr><th scope="row">03 · كتلة كربون مضغوطة</th><td>المواد العضوية والعكارة</td></tr>
+              <tr><th scope="row">04 · تناضح عكسي <span class="u">0.0001 ميكرون</span></th><td>الأملاح الذائبة والمعادن الثقيلة والبكتيريا</td></tr>
+              <tr><th scope="row">05 · فلتر ما بعد التنقية</th><td>يُعيد توازن الطعم ويحفظ الماء صافيًا في الخزان</td></tr>
             </tbody>
           </table>
         </div>
@@ -218,6 +220,32 @@
           </ul>
           <p class="box__note">تقرير الفحص يُكتب أمامك في الزيارة، ويُترك معك على ورق.</p>
         </div>
+      </div>
+
+      <div class="check">
+        <h3 class="check__h">الفحص في مطبخك</h3>
+        <ol class="check__steps">
+          <li><b>عيّنة أولى</b><span>من حنفية مطبخك، قبل أي تركيب.</span></li>
+          <li><b>التركيب</b><span>45 إلى 60 دقيقة داخل دولاب الحوض.</span></li>
+          <li><b>عيّنة ثانية</b><span>من حنفية الشرب بعد التشغيل.</span></li>
+          <li><b>القياس</b><span>الجهاز أمامك، والنتيجة تُكتب على ورق يبقى معك.</span></li>
+        </ol>
+        <p class="check__note">النطاقات في الجدول أدناه هي ما يظهره هذا النوع من الفحص عادةً على مياه الشبكة، وليست قياسات أجريناها لهذا الموقع. القياس الذي يهم هو الذي يُكتب أمامك، وقد يختلف بحسب مصدر مياهك وتغيّر الشبكة.</p>
+        <div class="table-wrap">
+          <table class="tbl">
+            <caption class="sr-only">نطاقات يتوقعها الفحص قبل التركيب وبعده</caption>
+            <thead>
+              <tr><th scope="col">المؤشر</th><th scope="col">قبل التركيب</th><th scope="col">بعد التركيب</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">الكلور المتبقي <span class="u">mg/L</span></th><td>0.5 – 1.0</td><td class="good">أقل من 0.05</td></tr>
+              <tr><th scope="row">العكارة <span class="u">NTU</span></th><td>3 – 6</td><td class="good">أقل من 0.5</td></tr>
+              <tr><th scope="row">الأملاح الذائبة <span class="u">mg/L</span></th><td>350 – 500</td><td class="good">50 – 100</td></tr>
+              <tr><th scope="row">الحديد <span class="u">mg/L</span></th><td>0.2 – 0.4</td><td class="good">أقل من 0.03</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="check__fine">نطاقات توضيحية لموقع تجريبي، وليست نتيجة فحص رسمي.</p>
       </div>
     </div>
   </section>
@@ -501,6 +529,21 @@
 
 </main>
 
+<aside class="dnote" id="dnote" aria-labelledby="dnote-h">
+  <div class="wrap dnote__in">
+    <div class="dnote__copy">
+      <p class="dnote__h" id="dnote-h">كل ما تراه هنا يمكن أن يتغيّر.</p>
+      <p class="dnote__t">هذه صفحة تجريبية لعلامة افتراضية. الألوان، واسم العلامة، والشعار، وتفاصيل المنتج، كلها تُستبدل بعلامتك أنت.</p>
+    </div>
+    <div class="dnote__actions">
+      <a class="btn btn--copper btn--sm" href="https://bluener-dotcom.github.io/bluener-technologies/contact.html?project=zulal#project-form">اطلب صفحة مثلها</a>
+      <button class="dnote__x" type="button" id="dnoteX" aria-label="إخفاء هذه الملاحظة">
+        <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</aside>
+
 <footer class="ftr">
   <div class="wrap ftr__in">
     <div class="ftr__brand">
@@ -529,6 +572,6 @@
   </div>
 </div>
 
-<script src="assets/js/main.js?v=1" defer></script>
+<script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>
